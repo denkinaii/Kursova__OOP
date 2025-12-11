@@ -1,0 +1,129 @@
+{
+    "capacity": 40,
+    "itemCount": 13,
+    "items": [
+        {
+            "count": 10,
+            "description": "Basic resource.",
+            "icon": "img/wood.png",
+            "name": "Wood",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 5,
+            "description": "Basic resource.",
+            "icon": "img/stone.png",
+            "name": "Stone",
+            "type": "Material",
+            "value": 0,
+            "weight": 2
+        },
+        {
+            "count": 5,
+            "description": "Heavy metal.",
+            "icon": "img/iron_ore.png",
+            "name": "Iron Ore",
+            "type": "Material",
+            "value": 0,
+            "weight": 3
+        },
+        {
+            "count": 5,
+            "description": "Fuel.",
+            "icon": "img/coal.png",
+            "name": "Coal",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 4,
+            "description": "Material.",
+            "icon": "img/string.png",
+            "name": "String",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 5,
+            "description": "Material.",
+            "icon": "img/leather.png",
+            "name": "Leather",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 4,
+            "description": "Shiny.",
+            "icon": "img/gold_ingot.png",
+            "name": "Gold Ingot",
+            "type": "Material",
+            "value": 0,
+            "weight": 2
+        },
+        {
+            "count": 3,
+            "description": "Rare gem.",
+            "icon": "img/diamond.png",
+            "name": "Diamond",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 3,
+            "description": "Crop.",
+            "icon": "img/wheat.png",
+            "name": "Wheat",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 2,
+            "description": "Fungus.",
+            "icon": "img/mushroom.png",
+            "name": "Mushroom",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 1,
+            "description": "Container.",
+            "icon": "img/bowl.png",
+            "name": "Bowl",
+            "type": "Material",
+            "value": 0,
+            "weight": 1
+        },
+        {
+            "count": 3,
+            "description": "Food.",
+            "icon": "img/apple.png",
+            "name": "Apple",
+            "type": "Food",
+            "value": 5,
+            "weight": 1
+        },
+        {
+            "count": 2,
+            "description": "Food.",
+            "icon": "img/bread.png",
+            "name": "Bread",
+            "type": "Food",
+            "value": 10,
+            "weight": 1
+        }
+    ],
+    "message": "New game! Full starter kit added.",
+    "player": {
+        "damage": 10,
+        "hp": 50,
+        "max_hp": 100
+    }
+}
